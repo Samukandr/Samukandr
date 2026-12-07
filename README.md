@@ -36,8 +36,8 @@ Aqui você encontrará alguns dos meus projetos e contribuições recentes.
 
 Se você deseja entrar em contato para discutir tecnologia, projetos ou oportunidades:
 
-* **LinkedIn:** [Seu link do LinkedIn]
-* **Email:** [Seu email de contato]
+* **LinkedIn:** https://www.linkedin.com/in/samukandr/
+* **Email:** samuelvasc11@gmail.com
 
 <br>
 
